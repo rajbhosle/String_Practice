@@ -1,12 +1,12 @@
 public class StringConcat {
     public static void main(String[] args) {
 
-        String str1 = "ashok";
+        String s1 = "ashok";
 
-        String str2 = "it";
+        String s2 = "it";
 
-        String str3 = str1.concat(str2);
+        String s3 = s1.concat(s2);
 
-        System.out.println(str3);
+        System.out.println(s3);
     }
 }
